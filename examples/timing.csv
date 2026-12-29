@@ -1,0 +1,9 @@
+unit,before,after
+workload-a,100,75
+workload-b,200,160
+workload-c,300,210
+workload-d,400,292
+workload-e,500,405
+workload-f,600,468
+workload-g,700,532
+workload-h,800,568
